@@ -25,14 +25,15 @@ requirements:
     - python ${{ python_min }}.*
   run:
     - python >=${{ python_min }}
-    - language-data >=1.2
 
 tests:
   - python:
       imports:
         - langcodes
       pip_check: true
-      python_version: ${{ python_min }}.*
+      python_version:
+        - ${{ python_min }}.*
+        - "*"
 
 about:
   summary: Tools for labeling human languages with IETF language tags

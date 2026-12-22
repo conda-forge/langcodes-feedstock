@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: langcodes
-  version: 3.5.1
+  version: "3.5.2"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/langcodes-${{ version }}.tar.gz
-  sha256: 40bff315e01b01d11c2ae3928dd4f5cbd74dd38f9bd912c12b9a3606c143f731
+  sha256: d8280fc8f4b6d277d3cb7b5628f613f52c8670e7b7bad711b5695f28f7cbf236
 
 build:
   number: 0
